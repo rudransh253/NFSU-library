@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>City Public Library - Borrow a Book</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="books.html">Book List</a>
+    <a href="borrow.html" class="active">Borrow a Book</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div class="page-banner">
+    <h1>Borrow a Book</h1>
+    <p>Fill in the form below. Our librarian will confirm availability within 24 hours.</p>
+</div>
+
+  <h2>Rules</h2>
+
+    <div class="white-box">
+        <ol>
+            <li>All visitors must register for a free Library Card before borrowing books.</li>
+            <li>A maximum of 2 books may be borrowed at a time per member.</li>
+            <li>Books must be returned within <b>14 days</b> of the borrowing date.</li>
+            <li>A late fine of <b>Rs. 35 per day</b> will be charged on overdue books.</li>
+            <li>Books that are lost or damaged must be replaced or compensated at full market cost.</li>
+            <li>Silence must be maintained in reading and study areas at all times.</li>
+            <li>Food and drinks are not permitted inside the library.</li>
+            <li>Mobile phones must be kept on silent mode while inside.</li>
+            <li>Handle all books and library property with care. Do not fold pages or write in books.</li>
+        </ol>
+    </div>
+
+    <br>
+
+    <div class="white-box">
+        <form>
+
+            <p class="section-title">Details</p>
+
+            <label>Full Name:</label>
+            <input type="text" name="fullname" placeholder="Enter your full name">
+
+            <label>Email Address:</label>
+            <input type="email" name="email" placeholder="Enter your email address">
+
+            <label>Phone Number:</label>
+            <input type="number" name="phone" placeholder="Enter your 10-digit phone number">
+
+            <label>Library Card Number:</label>
+            <input type="text" name="cardno" placeholder="e.g. LC-2024-001">
+            <p class="form-row-note">Do not have a card? Visit the library counter to register for free.</p>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender" value="male"> Male
+            <input type="radio" name="gender" value="female"> Female
+           
+            <p class="section-title">Book Details</p>
+
+            <label>Select Book 1:</label>
+            <select name="book1">
+                <option>-- Select a Book --</option>
+                <option>L001 - The Guide (R.K. Narayan)</option>
+                <option>L003 - Train to Pakistan (Khushwant Singh)</option>
+                <option>L005 - A Suitable Boy (Vikram Seth)</option>
+                <option>L006 - Discovery of India (Nehru)</option>
+                <option>L007 - India After Gandhi (Ramachandra Guha)</option>
+                <option>L009 - Wings of Fire (A.P.J. Abdul Kalam)</option>
+                <option>L011 - Playing It My Way (Sachin Tendulkar)</option>
+                <option>L012 - A Brief History of Time (Hawking)</option>
+                <option>L013 - The Code Book (Simon Singh)</option>
+            </select>
+
+            <label>Select Book 2 (Optional):</label>
+            <select name="book2">
+                <option>-- None --</option>
+                <option>L001 - The Guide (R.K. Narayan)</option>
+                <option>L003 - Train to Pakistan (Khushwant Singh)</option>
+                <option>L005 - A Suitable Boy (Vikram Seth)</option>
+                <option>L006 - Discovery of India (Nehru)</option>
+                <option>L007 - India After Gandhi (Ramachandra Guha)</option>
+                <option>L009 - Wings of Fire (A.P.J. Abdul Kalam)</option>
+                <option>L011 - Playing It My Way (Sachin Tendulkar)</option>
+                <option>L012 - A Brief History of Time (Hawking)</option>
+                <option>L013 - The Code Book (Simon Singh)</option>
+            </select>
+
+            <label>Borrow Date:</label>
+            <input type="date" name="borrowdate">
+
+            <label>Return Date:</label>
+            <input type="date" name="returndate">
+
+            <br>
+            <input type="submit" value="Submit Borrow Request">
+            <input type="reset" value="Clear Form">
+
+        </form>
+
+</body>
+</html>
